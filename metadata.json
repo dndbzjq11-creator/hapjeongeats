@@ -1,0 +1,5 @@
+{
+  "name": "Hapjeong Eats AI",
+  "description": "AI-powered restaurant recommendation service for Hapjeong Station area, providing curated choices based on menu categories within a 15-minute walk.",
+  "requestFramePermissions": []
+}
